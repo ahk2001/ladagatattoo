@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "La Daga Tattoo",
+    "tagline": "Estudio de Tatuajes",
+    "city": "El Ejido",
+    "neighborhood": "Almería",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "LA DAGA TATTOO — Estudio de Tatuajes en El Ejido (Almería)",
+    "description": "Estudio de tatuajes en El Ejido, Almería (C. Geranio, 31). Especialistas en Fine Line, Blackwork, Ilustración, Acuarela y Lettering bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34604839352",
+    "phone_display": "+34 604 839 352",
+    "instagram_handle": "ladaga.tattoo",
+    "instagram_url": "https://www.instagram.com/ladaga.tattoo/",
+    "address": "Calle Geranio, 31 · 04700 El Ejido, Almería",
+    "schedule": "Lunes a Sábado · 10:30 a 20:00 (con cita previa)",
+    "maps_query": "Calle Geranio 31, 04700 El Ejido, Almería, España",
+    "whatsapp_default_msg": "Hola La Daga Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "La Daga Tattoo",
+    "legal_address": "Calle Geranio, 31, 04700 El Ejido, Almería, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.webp",
+    "hero_mobile": "assets/images/homemobile.webp",
+    "studio_space": "assets/images/studio-space.webp"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "video": "assets/videos/video-01.mp4",
+        "alt": "Tatuaje de rana guerrera estilo japonés en blackwork con puntillismo",
+        "title": "Rana japonesa",
+        "category": "blackwork",
+        "artist": "Abel Fdez",
+        "style_label": "Blackwork · 4h sesión",
+        "year": "2025",
+        "caption": "BLACKWORK / ABEL FDEZ · PIERNA · SESIÓN DE 4 HORAS — ILUSTRACIÓN JAPONESA Y PUNTILLISMO"
+      },
+      {
+        "video": "assets/videos/video-02.mp4",
+        "alt": "Tatuaje fine line de jarrón ornamental con bonsái y girasol en brazo",
+        "title": "Jarrón y girasol",
+        "category": "fineline",
+        "artist": "Abel Fdez",
+        "style_label": "Fine Line · 3,5h sesión",
+        "year": "2025",
+        "caption": "FINE LINE / ABEL FDEZ · BRAZO · SESIÓN DE 3,5 HORAS — JARRÓN ORNAMENTAL CON BONSÁI"
+      },
+      {
+        "video": "assets/videos/video-03.mp4",
+        "alt": "Tatuaje botánico fine line de peonía y mariposas en antebrazo",
+        "title": "Peonía y mariposas",
+        "category": "fineline",
+        "artist": "Abel Fdez",
+        "style_label": "Fine Line · 4h sesión",
+        "year": "2025",
+        "caption": "FINE LINE / ABEL FDEZ · ANTEBRAZO · SESIÓN DE 4 HORAS — COMPOSICIÓN BOTÁNICA"
+      },
+      {
+        "video": "assets/videos/video-04.mp4",
+        "alt": "Tatuaje de ilustración cartoon clásico en línea fina en antebrazo",
+        "title": "Cartoon clásico",
+        "category": "ilustracion",
+        "artist": "Abel Fdez",
+        "style_label": "Ilustración · 3h sesión",
+        "year": "2025",
+        "caption": "ILUSTRACIÓN / ABEL FDEZ · ANTEBRAZO · SESIÓN DE 3 HORAS — TRAZO LIMPIO CARTOON"
+      },
+      {
+        "video": "assets/videos/video-05.mp4",
+        "alt": "Tatuaje fine line de ave, mariposa y ramas botánicas en antebrazo",
+        "title": "Ave y botánica",
+        "category": "fineline",
+        "artist": "Abel Fdez",
+        "style_label": "Fine Line · 3,5h sesión",
+        "year": "2025",
+        "caption": "FINE LINE / ABEL FDEZ · ANTEBRAZO · SESIÓN DE 3,5 HORAS — FAUNA Y HOJAS EN GRISES"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista residente",
+    "name": "Abel Fdez",
+    "specialty": "Fine Line, Blackwork & Ilustración",
+    "image": "assets/images/artist-abel.webp",
+    "alt": "Abel Fdez, tatuador residente en La Daga Tattoo, El Ejido"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.webp",
+        "alt": "Tatuaje de trébol de cuatro hojas con efecto acuarela en verde y ámbar en antebrazo",
+        "tab_title": "Trébol acuarela",
+        "tab_subtitle": "Acuarela · Abel Fdez",
+        "stage_title": "Trébol en acuarela y trazo fino",
+        "desc": "Composición orgánica sobre antebrazo que combina línea fina fluida con veladuras en tonos verdes y ocres sin saturar la piel.",
+        "artist": "Abel Fdez",
+        "zone": "Antebrazo interior",
+        "duration": "2 horas · 1 sesión",
+        "style": "Acuarela"
+      },
+      {
+        "image": "assets/images/tattoo-02.webp",
+        "alt": "Tatuaje blackwork de ramas con espinas y rosas en negro sólido en costillas",
+        "tab_title": "Espinas y rosas",
+        "tab_subtitle": "Blackwork · Abel Fdez",
+        "stage_title": "Ramas de espinas y rosas",
+        "desc": "Diseño anatómico adaptado a la línea de las costillas y el torso, ejecutado en negro sólido de alto contraste y silueta limpia.",
+        "artist": "Abel Fdez",
+        "zone": "Costillas y torso",
+        "duration": "3,5 horas · 1 sesión",
+        "style": "Blackwork"
+      },
+      {
+        "image": "assets/images/tattoo-03.webp",
+        "alt": "Tatuaje fine line de sol y luna con nubes en mano y lettering gótico en dedos",
+        "tab_title": "Sol, luna y lettering",
+        "tab_subtitle": "Fine Line & Lettering · Abel Fdez",
+        "stage_title": "Sol, luna y lettering en mano",
+        "desc": "Pieza de precisión en dorso de la mano con sombreado de arrastre fino, acompañada de tipografía gótica sólida en falanges.",
+        "artist": "Abel Fdez",
+        "zone": "Mano y dedos",
+        "duration": "3 horas · 1 sesión",
+        "style": "Fine Line"
+      },
+      {
+        "image": "assets/images/tattoo-04.webp",
+        "alt": "Tatuaje simétrico de mariposa ornamental en negro y grises en espalda",
+        "tab_title": "Mariposa ornamental",
+        "tab_subtitle": "Blackwork · Abel Fdez",
+        "stage_title": "Mariposa ornamental en espalda",
+        "desc": "Simetría cuidada con contrastes en negro intenso y degradados suaves para asegurar una lectura nítida con el paso del tiempo.",
+        "artist": "Abel Fdez",
+        "zone": "Espalda",
+        "duration": "2,5 horas · 1 sesión",
+        "style": "Blackwork"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato, la limpieza de las cabinas y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me tatué con Abel en La Daga Tattoo y desde el primer minuto el trato y la higiene del estudio son impecables.\"",
+        "detail": "Preparó el diseño con mucha paciencia hasta dar con la medida exacta y el resultado curado quedó perfecto.",
+        "author": "Alejandro Martín",
+        "initials": "AM",
+        "style": "Fine Line"
+      },
+      {
+        "quote": "\"Línea súper fina y limpia. Me aconsejó sobre la zona y el tamaño para que la pieza envejezca bien con los años.\"",
+        "detail": "Estudio muy cómodo en el centro de El Ejido, todo el material abierto delante de mí y cero prisas.",
+        "author": "Paula Sánchez",
+        "initials": "PS",
+        "style": "Botánico"
+      },
+      {
+        "quote": "\"Repetiría sin dudarlo. El negro sólido y los sombreados quedaron brutales, sin retoques ni parches.\"",
+        "detail": "Presupuesto claro por WhatsApp desde el principio y seguimiento completo de la curación.",
+        "author": "Javier Morales",
+        "initials": "JM",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Era mi primer tatuaje y iba con nervios, pero Abel transmite mucha calma y profesionalidad en cada detalle.\"",
+        "detail": "Desde la primera consulta hasta las pautas de cuidado posterior, una experiencia de diez.",
+        "author": "Carmen López",
+        "initials": "CL",
+        "style": "Acuarela"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y cabina solicitamos una señal que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector transpirable o film según la pieza y te entregamos la guía escrita: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión. No realizamos tatuajes a menores aunque vengan acompañados."
+    },
+    {
+      "question": "¿Qué métodos de pago aceptáis en el estudio?",
+      "answer": "Aceptamos Bizum, tarjeta de débito/crédito y efectivo en el estudio. Todos los presupuestos se confirman previamente por WhatsApp o en persona."
+    },
+    {
+      "question": "¿Hacéis diseños personalizados o cover-ups?",
+      "answer": "Sí. Cuéntanos tu idea o envíanos una foto nítida con luz natural por WhatsApp si se trata de un arreglo o cover-up, y valoraremos el diseño más adecuado."
+    }
+  ],
+  "triage": {
+    "styles": ["Fine Line", "Blackwork", "Acuarela", "Ilustración", "Lettering", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (10:30–14:00)", "default": false },
+      { "label": "Tarde", "value": "Tarde (16:00–20:00)", "default": false }
+    ]
+  }
+}
